@@ -1,0 +1,172 @@
+/* ESTILO GENERAL CATALOGO YEEZY */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    color: #111;
+    line-height: 1.6;
+}
+
+/* NAVEGACIÓN COMPARTIDA */
+nav {
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eaeaea;
+}
+
+nav h1 a {
+    letter-spacing: 8px;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    color: #111;
+    text-decoration: none;
+}
+
+nav ul { 
+    display: flex; 
+    list-style: none; 
+}
+
+nav ul li { 
+    margin-left: 30px; 
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #999;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+}
+
+nav ul li a:hover, nav ul li a.active { 
+    color: #111; 
+    font-weight: bold;
+}
+
+/* CONTENEDOR DEL CATÁLOGO */
+.catalog-container {
+    padding: 60px 8%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.catalog-header {
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.catalog-header h2 {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.catalog-header p {
+    color: #666;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+/* LIMPIEZA Y REDISEÑO DE LA TABLA */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+}
+
+th {
+    background-color: #111111;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    padding: 18px 20px;
+    text-align: left;
+    font-weight: 400;
+}
+
+td {
+    padding: 25px 20px;
+    border-bottom: 1px solid #e5e5e5;
+    vertical-align: middle;
+    color: #333;
+}
+
+/* FILA HOVER */
+tr:hover td {
+    background-color: #fcfcf9;
+}
+
+/* TIPOGRAFÍA DE CELDAS INTERNAS */
+.prod-title {
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.95rem;
+    color: #111;
+}
+
+.prod-desc {
+    font-size: 0.88rem;
+    color: #565656;
+    max-width: 400px;
+    line-height: 1.6;
+}
+
+.prod-price {
+    font-weight: bold;
+    color: #000;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+/* IMÁGENES DE LOS SNEAKERS */
+.prod-img img {
+    width: 110px;
+    height: auto;
+    display: block;
+    mix-blend-mode: multiply; /* Suprime fondos blancos de las fotos si los hay */
+    filter: grayscale(15%);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+tr:hover .prod-img img {
+    transform: scale(1.1) rotate(-2deg);
+}
+
+/* ELEMENTOS COMPLEMENTARIOS */
+.disclaimer {
+    font-size: 0.75rem;
+    color: #888;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+footer {
+    border-top: 1px solid #eaeaea;
+    padding: 40px 8%;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+footer p {
+    font-size: 0.75rem;
+    color: #aaa;
+    letter-spacing: 1px;
+}
